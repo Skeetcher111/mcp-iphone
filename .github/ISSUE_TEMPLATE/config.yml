@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Бот поддержки MCP iPhone
+    url: https://t.me/mcpiphone_bot
+    about: Ответим быстрее, можно прислать скрин
+  - name: Сайт mcpiphone.ru
+    url: https://mcpiphone.ru
+    about: Скачать программу для Windows и Mac

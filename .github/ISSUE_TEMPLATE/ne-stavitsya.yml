@@ -1,0 +1,33 @@
+name: Не ставится приложение
+description: Программа не устанавливает приложение на iPhone или выдаёт ошибку
+labels: [установка]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Быстрее всего помогут в боте поддержки: t.me/mcpiphone_bot (там можно прислать скрин). Здесь тоже ответим.
+        Не пишите сюда пароль Apple ID, номер телефона и другие личные данные.
+  - type: input
+    id: app
+    attributes:
+      label: Какое приложение ставите
+      placeholder: Сбербанк Онлайн
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Модель iPhone и версия iOS
+      placeholder: iPhone 13, iOS 18.5
+  - type: dropdown
+    id: os
+    attributes:
+      label: Компьютер
+      options: [Windows, Mac]
+  - type: textarea
+    id: what
+    attributes:
+      label: Что происходит
+      description: На каком шаге остановилось и какой текст ошибки на экране
+    validations:
+      required: true
